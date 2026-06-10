@@ -1,0 +1,95 @@
+{
+  "grand_total": 526750.0,
+  "bucket_totals": {
+    "Current": 53100.0,
+    "1-30": 123100.0,
+    "31-60": 66300.0,
+    "61-90": 68250.0,
+    "91-120": 80400.0,
+    "120+": 135600.0
+  },
+  "customer_totals": {
+    "Apollo Hospital Group": 107500.0,
+    "Sunrise Pharmacy Chain": 126250.0,
+    "City Care Clinics": 20200.0,
+    "HealthPlus Retail Pharmacy": 128200.0,
+    "Meridian Medical Center": 144600.0
+  },
+  "invoice_buckets": {
+    "INV-1041": {
+      "open_balance": 48500.0,
+      "days_past_due": 70,
+      "bucket": "61-90"
+    },
+    "INV-1067": {
+      "open_balance": 31200.0,
+      "days_past_due": 25,
+      "bucket": "1-30"
+    },
+    "INV-1089": {
+      "open_balance": 27800.0,
+      "days_past_due": 0,
+      "bucket": "Current"
+    },
+    "INV-1003": {
+      "open_balance": 62400.0,
+      "days_past_due": 120,
+      "bucket": "120+"
+    },
+    "INV-1022": {
+      "open_balance": 19750.0,
+      "days_past_due": 71,
+      "bucket": "61-90"
+    },
+    "INV-1078": {
+      "open_balance": 44100.0,
+      "days_past_due": 9,
+      "bucket": "1-30"
+    },
+    "INV-1055": {
+      "open_balance": 11300.0,
+      "days_past_due": 39,
+      "bucket": "31-60"
+    },
+    "INV-1083": {
+      "open_balance": 8900.0,
+      "days_past_due": 0,
+      "bucket": "Current"
+    },
+    "INV-0971": {
+      "open_balance": 73200.0,
+      "days_past_due": 146,
+      "bucket": "120+"
+    },
+    "INV-1014": {
+      "open_balance": 38600.0,
+      "days_past_due": 98,
+      "bucket": "91-120"
+    },
+    "INV-1092": {
+      "open_balance": 16400.0,
+      "days_past_due": 0,
+      "bucket": "Current"
+    },
+    "INV-1048": {
+      "open_balance": 55000.0,
+      "days_past_due": 56,
+      "bucket": "31-60"
+    },
+    "INV-1071": {
+      "open_balance": 29300.0,
+      "days_past_due": 20,
+      "bucket": "1-30"
+    },
+    "INV-1009": {
+      "open_balance": 41800.0,
+      "days_past_due": 105,
+      "bucket": "91-120"
+    },
+    "INV-1080": {
+      "open_balance": 18500.0,
+      "days_past_due": 5,
+      "bucket": "1-30"
+    }
+  }
+}
